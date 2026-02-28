@@ -1,0 +1,9 @@
+# Multi-Agent TODO App Orchestrator
+# Python 3.8+ required
+
+# Claude API integration
+anthropic>=0.39.0
+
+# Optional: Environment variable management (recommended)
+python-dotenv>=1.0.0
+
